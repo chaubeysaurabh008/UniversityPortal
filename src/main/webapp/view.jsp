@@ -1,75 +1,195 @@
 <%@ page import="java.sql.*" %>
+<%@ page import="com.project.DBConnection" %>
 
+<%
+String admin = (String)session.getAttribute("admin");
+
+if(admin == null){
+    response.sendRedirect("login.jsp");
+    return;
+}
+%>
+
+<!DOCTYPE html>
 <html>
 <head>
+
+<meta charset="UTF-8">
+<title>View Students</title>
+
 <style>
 
-table{
-    width:80%;
-    margin:auto;
-    border-collapse:collapse;
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
 }
 
-th,td{
-    border:1px solid black;
-    padding:10px;
-    text-align:center;
+body{
+background:#f2f2f2;
+}
+
+.header{
+background:#800000;
+color:white;
+padding:20px;
+}
+
+.container{
+width:95%;
+margin:30px auto;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+background:white;
 }
 
 th{
-    background-color:red;
-    color:white;
+background:#800000;
+color:white;
+padding:12px;
 }
 
-h1{
-    text-align:center;
+td{
+padding:10px;
+text-align:center;
+border:1px solid #ddd;
+}
+
+tr:nth-child(even){
+background:#f8f8f8;
+}
+
+.btn{
+padding:8px 15px;
+text-decoration:none;
+border-radius:5px;
+color:white;
+}
+
+.edit{
+background:#2196F3;
+}
+
+.delete{
+background:red;
+}
+
+.back{
+display:inline-block;
+margin-bottom:20px;
+padding:10px 18px;
+background:#800000;
+color:white;
+text-decoration:none;
+border-radius:5px;
 }
 
 </style>
+
 </head>
 
 <body>
 
-<h1>STUDENT DETAILS</h1>
+<div class="header">
+
+<h1>Student Details</h1>
+
+</div>
+
+<div class="container">
+
+<a href="admin.jsp" class="back">Back</a>
 
 <table>
 
 <tr>
-    <th>ID</th>
-    <th>NAME</th>
-    <th>EMAIL</th>
-    <th>MOBILE</th>
+
+<th>ID</th>
+<th>Name</th>
+<th>Enrollment</th>
+<th>Email</th>
+<th>Course</th>
+<th>Semester</th>
+<th>Edit</th>
+<th>Delete</th>
+
 </tr>
 
 <%
-Class.forName("com.mysql.cj.jdbc.Driver");
 
-Connection con =
-DriverManager.getConnection(
-"jdbc:mysql://localhost:3306/university",
-"root",
-"Saurabh1");
+try{
 
-Statement st = con.createStatement();
+Connection con=DBConnection.getConnection();
 
-ResultSet rs =
-st.executeQuery("select * from student");
+PreparedStatement ps=con.prepareStatement("SELECT * FROM students");
+
+ResultSet rs=ps.executeQuery();
 
 while(rs.next()){
+
 %>
 
 <tr>
-    <td><%= rs.getInt(1) %></td>
-    <td><%= rs.getString(2) %></td>
-    <td><%= rs.getString(3) %></td>
-    <td><%= rs.getString(4) %></td>
+
+<td><%=rs.getInt("id")%></td>
+
+<td><%=rs.getString("name")%></td>
+
+<td><%=rs.getString("enrollment")%></td>
+
+<td><%=rs.getString("email")%></td>
+
+<td><%=rs.getString("course")%></td>
+
+<td><%=rs.getString("semester")%></td>
+
+<td>
+
+<a class="btn edit"
+href="editStudent.jsp?id=<%=rs.getInt("id")%>">
+
+Edit
+
+</a>
+
+</td>
+
+<td>
+
+<a class="btn delete"
+href="DeleteServlet?id=<%=rs.getInt("id")%>">
+
+Delete
+
+</a>
+
+</td>
+
 </tr>
 
 <%
+
 }
+
+rs.close();
+ps.close();
+con.close();
+
+}catch(Exception e){
+
+out.println(e);
+
+}
+
 %>
 
 </table>
+
+</div>
 
 </body>
 </html>

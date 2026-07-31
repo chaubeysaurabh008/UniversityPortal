@@ -1,89 +1,184 @@
+<%@ page language="java" contentType="text/html;charset=UTF-8"%>
+
+<%
+String admin=(String)session.getAttribute("admin");
+
+if(admin==null){
+    response.sendRedirect("login.jsp");
+    return;
+}
+%>
+
+<!DOCTYPE html>
 <html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Admin Dashboard</title>
+
 <style>
 
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
 body{
+    background:#f4f4f4;
+}
 
-font-family:Arial;
+.header{
 
-background-color:#f5f5f5;
+    background:#800000;
+    color:white;
+    padding:20px;
+
+}
+
+.header h1{
+
+    display:inline;
+
+}
+
+.header p{
+
+    float:right;
+    margin-top:5px;
+    font-size:18px;
 
 }
 
 .container{
 
-width:400px;
-
-margin:auto;
-
-margin-top:50px;
-
-padding:20px;
-
-background:white;
-
-border-radius:10px;
-
-box-shadow:0px 0px 10px gray;
+    width:1100px;
+    margin:30px auto;
 
 }
 
-h1{
+.card{
 
-text-align:center;
-
-color:red;
-
-}
-
-input{
-
-width:100%;
-
-padding:10px;
-
-margin-top:10px;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
 
 }
 
-button{
+.card h2{
 
-width:100%;
+    margin-bottom:20px;
+    color:#800000;
 
-padding:10px;
+}
 
-margin-top:15px;
+.btn{
 
-background:red;
+    display:inline-block;
+    width:220px;
+    padding:15px;
+    margin:10px;
+    text-align:center;
+    text-decoration:none;
+    background:#800000;
+    color:white;
+    border-radius:6px;
+    font-size:18px;
 
-color:white;
+}
 
-border:none;
+.btn:hover{
+
+    background:#a00000;
+
+}
+
+.footer{
+
+    margin-top:50px;
+    text-align:center;
+    padding:20px;
+    background:#800000;
+    color:white;
 
 }
 
 </style>
+
+</head>
+
 <body>
 
-<h1>ADMIN LOGIN</h1>
+<div class="header">
 
-<form>
+<h1>BBD University Admin Dashboard</h1>
 
-Username:
+<p>Welcome, <%=admin%></p>
 
-<input type="text">
+</div>
 
-<br><br>
+<div class="container">
 
-Password:
+<div class="card">
 
-<input type="password">
+<h2>Administration Panel</h2>
 
-<br><br>
+<a href="viewAdmissions.jsp" class="btn">
+View Admission Requests
+</a>
 
-<input type="submit"
-value="LOGIN">
+<a href="addStudent.jsp" class="btn">
+Add Student
+</a>
 
-</form>
+<a href="viewStudents.jsp" class="btn">
+View Students
+</a>
+
+<a href="searchStudent.jsp" class="btn">
+Search Student
+</a>
+
+<a href="dashboardStats.jsp" class="btn">
+Dashboard Statistics
+</a>
+
+<a href="uploadResult.jsp" class="btn">
+Upload Result
+</a>
+
+<a href="result.jsp" class="btn">
+View Results
+</a>
+
+<a href="attendance.jsp" class="btn">
+Attendance Management
+</a>
+
+<a href="changePassword.jsp" class="btn">
+Change Password
+</a>
+
+<a href="LogoutServlet" class="btn">
+Logout
+</a>
+
+</div>
+
+</div>
+
+<div class="footer">
+
+<h3>BBD University Portal</h3>
+
+<p>© 2026 BBD University. All Rights Reserved.</p>
+
+</div>
 
 </body>
+
 </html>

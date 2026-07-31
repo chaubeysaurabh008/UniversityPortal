@@ -1,62 +1,47 @@
 <%@ page language="java" contentType="text/html; charset=UTF-8"
-    pageEncoding="UTF-8"%>
+pageEncoding="UTF-8"%>
+
 <!DOCTYPE html>
 <html>
-
 <head>
 
-<title>Student Result Portal</title>
+<meta charset="UTF-8">
+<title>Login Portal</title>
 
 <style>
 
 body{
-
     margin:0;
-    background:#f2f2f2;
+    padding:0;
     font-family:Arial;
-
+    background:#f2f2f2;
 }
 
 .container{
-
     width:400px;
-
-    margin:100px auto;
-
+    margin:80px auto;
     background:white;
-
     padding:30px;
-
     border-radius:10px;
-
-    box-shadow:0px 0px 10px gray;
-
+    box-shadow:0 0 10px gray;
 }
 
 h1{
-
     text-align:center;
-
-    color:red;
-
+    color:#800000;
 }
 
 label{
-
-    font-size:18px;
-
+    font-weight:bold;
 }
 
-input{
+select,input{
 
     width:100%;
-
     padding:10px;
-
     margin-top:5px;
-
+    margin-bottom:15px;
     border:1px solid gray;
-
     border-radius:5px;
 
 }
@@ -64,26 +49,19 @@ input{
 button{
 
     width:100%;
-
-    padding:10px;
-
-    background:red;
-
+    padding:12px;
+    background:#800000;
     color:white;
-
     border:none;
-
     border-radius:5px;
-
-    cursor:pointer;
-
     font-size:18px;
+    cursor:pointer;
 
 }
 
 button:hover{
 
-    background:darkred;
+    background:#a00000;
 
 }
 
@@ -95,29 +73,35 @@ button:hover{
 
 <div class="container">
 
-<h1>Admin login portal</h1>
+<h1>University Login</h1>
 
-<form action="login.jsp" method="post">
+<form action="LoginServlet" method="post">
 
-<label>Admin Id</label>
+<label>Select Role</label>
+
+<select name="role">
+
+<option value="admin">Admin</option>
+
+<option value="student">Student</option>
+
+</select>
+
+<label>Username / Email</label>
 
 <input
 type="text"
-name="stu"
-placeholder="Enter Admin Id"
+name="username"
+placeholder="Enter Username or Email"
 required>
-
-<br><br>
 
 <label>Password</label>
 
 <input
-type="text"
-name="Pass"
+type="password"
+name="password"
 placeholder="Enter Password"
 required>
-
-<br><br>
 
 <button type="submit">
 
@@ -130,5 +114,4 @@ LOGIN
 </div>
 
 </body>
-
 </html>

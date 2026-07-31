@@ -1,5 +1,5 @@
 <%@ page language="java" contentType="text/html; charset=UTF-8"
-    pageEncoding="UTF-8"%>
+pageEncoding="UTF-8"%>
 
 <!DOCTYPE html>
 <html>
@@ -16,78 +16,169 @@
 
 <body>
 
+<header>
+
+<h1>BABU BANARASI DAS UNIVERSITY</h1>
+
+</header>
+
+<div class="navbar">
+
+<a href="index.jsp">HOME</a>
+
+<a href="about.jsp">ABOUT</a>
+
+<a href="admission.jsp">ADMISSION</a>
+
+<a href="placement.jsp">PLACEMENT</a>
+
+<a href="contact.jsp">CONTACT</a>
+
+<a href="login.jsp">LOGIN</a>
+
+</div>
+
+<div class="content">
+
 <h2>About BBD University</h2>
 
 <p>
-Babu Banarasi Das University (BBDU), Lucknow, is one of the leading private
-universities in Uttar Pradesh. Established with the vision of providing
-quality education and promoting innovation, the university has become a
-center of excellence in higher education.
+
+Babu Banarasi Das University (BBDU), Lucknow, is one of the leading private universities in Uttar Pradesh. The university was established with the vision of providing quality education, promoting innovation, and developing future leaders through excellence in teaching and research.
+
 </p>
+
+<h2>Vision</h2>
 
 <p>
-The university offers undergraduate, postgraduate, and doctoral programs
-in various disciplines, including Engineering, Management, Pharmacy, Law,
-Computer Applications, Commerce, and Humanities. BBDU is dedicated to
-developing skilled professionals and responsible citizens.
+
+To become a globally recognized university by providing world-class education, fostering innovation, research, leadership, and ethical values among students.
+
 </p>
 
-<p>
-BBD University is known for its modern infrastructure, experienced faculty,
-well-equipped laboratories, digital libraries, sports facilities, and
-excellent placement opportunities. The university provides students with
-a dynamic learning environment that supports both academic and personal
-growth.
-</p>
-
-<h3>University Highlights</h3>
+<h2>Mission</h2>
 
 <ul>
 
-<li>
-<b>Established:</b> 2010
-</li>
+<li>Provide quality education with practical learning.</li>
 
-<li>
-<b>Location:</b> Lucknow, Uttar Pradesh
-</li>
+<li>Develop skilled professionals for industry.</li>
 
-<li>
-<b>Type:</b> Private University
-</li>
+<li>Promote research and innovation.</li>
 
-<li>
-<b>Programs Offered:</b> UG, PG, and Ph.D.
-</li>
+<li>Encourage entrepreneurship and leadership.</li>
 
-<li>
-<b>Popular Courses:</b> B.Tech, MBA, MCA, BCA, BBA, Law, Pharmacy
-</li>
-
-<li>
-<b>Campus Facilities:</b> Library, Hostels, Sports Complex, Labs
-</li>
-
-<li>
-<b>Placement Support:</b> 100+ Companies Visit Every Year
-</li>
-
-<li>
-<b>Highest Package:</b> Up to 24 LPA
-</li>
-
-<li>
-<b>Student Focus:</b> Innovation, Leadership, and Career Development
-</li>
+<li>Build responsible citizens with strong moral values.</li>
 
 </ul>
 
+<h2>Courses Offered</h2>
+
+<ul>
+
+<li>B.Tech / M.Tech</li>
+
+<li>BCA / MCA</li>
+
+<li>BBA / MBA</li>
+
+<li>B.Com / M.Com</li>
+
+<li>Pharmacy</li>
+
+<li>Law</li>
+
+<li>Architecture</li>
+
+<li>Education</li>
+
+<li>Humanities</li>
+
+</ul>
+
+<h2>Campus Facilities</h2>
+
+<ul>
+
+<li>Modern Smart Classrooms</li>
+
+<li>Central Digital Library</li>
+
+<li>Advanced Computer Laboratories</li>
+
+<li>Sports Complex</li>
+
+<li>Separate Hostel Facilities</li>
+
+<li>Wi-Fi Enabled Campus</li>
+
+<li>Medical Facility</li>
+
+<li>Cafeteria</li>
+
+<li>Auditorium & Seminar Halls</li>
+
+</ul>
+
+<h2>Placement Support</h2>
+
 <p>
-BBD University continues to inspire students through its commitment to
-academic excellence, research, and innovation. It remains one of the
-preferred destinations for higher education in India and strives to build
-future leaders who contribute positively to society.
+
+The university has a dedicated Training and Placement Cell that organizes placement drives, internships, industrial visits, aptitude training, mock interviews, and personality development programs. Many reputed companies recruit students every year.
+
 </p>
+
+<h2>Why Choose BBD University?</h2>
+
+<ul>
+
+<li>Experienced Faculty</li>
+
+<li>Excellent Placement Record</li>
+
+<li>Industry-Oriented Curriculum</li>
+
+<li>Modern Infrastructure</li>
+
+<li>Research Opportunities</li>
+
+<li>Safe and Green Campus</li>
+
+</ul>
+
+</div>
+
+<footer>
+
+<h3>Babu Banarasi Das University</h3>
+
+<p>
+
+Sector I, Dr. Akhilesh Das Nagar,
+Faizabad Road,
+Lucknow - 226028
+
+</p>
+
+<p>
+
+Email : info@bbdu.ac.in
+
+</p>
+
+<p>
+
+Phone : +91-522-3911100
+
+</p>
+
+<p>
+
+© 2026 BBD University. All Rights Reserved.
+
+</p>
+
+</footer>
 
 </body>
 

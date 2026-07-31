@@ -1,3 +1,8 @@
 eclipse.preferences.version=1
+encoding//src/main/webapp/dashboardStats.jsp=UTF-8
 encoding//src/main/webapp/index.jsp=UTF-8
+encoding//src/main/webapp/marksheet.jsp=UTF-8
+encoding//src/main/webapp/searchStudent.jsp=UTF-8
+encoding//src/main/webapp/viewAdmissions.jsp=UTF-8
+encoding//src/main/webapp/viewResults.jsp=UTF-8
 encoding/<project>=UTF-8

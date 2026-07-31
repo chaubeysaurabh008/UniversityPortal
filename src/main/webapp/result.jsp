@@ -1,90 +1,79 @@
-<%@ page language="java" contentType="text/html; charset=UTF-8"
-    pageEncoding="UTF-8"%>
+<%@ page import="java.sql.*" %>
+<%@ page import="com.project.DBConnection" %>
+
+<%
+String studentName = (String)session.getAttribute("studentName");
+String enrollment = (String)session.getAttribute("enrollment");
+
+if(studentName == null){
+    response.sendRedirect("login.jsp");
+    return;
+}
+%>
+
 <!DOCTYPE html>
 <html>
-
 <head>
 
-<title>Student Result Portal</title>
+<meta charset="UTF-8">
+<title>Student Result</title>
 
 <style>
 
 body{
-
-    margin:0;
-    background:#f2f2f2;
     font-family:Arial;
-
+    background:#f2f2f2;
 }
 
 .container{
-
-    width:400px;
-
-    margin:100px auto;
-
+    width:800px;
+    margin:40px auto;
     background:white;
-
     padding:30px;
-
     border-radius:10px;
-
-    box-shadow:0px 0px 10px gray;
-
+    box-shadow:0 0 10px gray;
 }
 
-h1{
-
+h2{
     text-align:center;
-
-    color:red;
-
+    color:#800000;
 }
 
-label{
-
-    font-size:18px;
-
-}
-
-input{
-
+table{
     width:100%;
-
-    padding:10px;
-
-    margin-top:5px;
-
-    border:1px solid gray;
-
-    border-radius:5px;
-
+    border-collapse:collapse;
+    margin-top:20px;
 }
 
-button{
+table th,table td{
+    border:1px solid #ccc;
+    padding:12px;
+    text-align:center;
+}
 
-    width:100%;
-
-    padding:10px;
-
-    background:red;
-
+th{
+    background:#800000;
     color:white;
-
-    border:none;
-
-    border-radius:5px;
-
-    cursor:pointer;
-
-    font-size:18px;
-
 }
 
-button:hover{
+.pass{
+    color:green;
+    font-weight:bold;
+}
 
-    background:darkred;
+.fail{
+    color:red;
+    font-weight:bold;
+}
 
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:10px 20px;
+    background:#800000;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
 }
 
 </style>
@@ -95,40 +84,89 @@ button:hover{
 
 <div class="container">
 
-<h1>Student Result Portal</h1>
+<h2>Student Result</h2>
 
-<form action="resultview.jsp" method="post">
+<p><b>Name:</b> <%=studentName%></p>
+<p><b>Enrollment:</b> <%=enrollment%></p>
 
-<label>Roll Number</label>
+<table>
 
-<input
-type="text"
-name="roll"
-placeholder="Enter Roll Number"
-required>
+<tr>
+<th>Semester</th>
+<th>Sub1</th>
+<th>Sub2</th>
+<th>Sub3</th>
+<th>Sub4</th>
+<th>Sub5</th>
+<th>Total</th>
+<th>%</th>
+<th>Status</th>
+</tr>
 
-<br><br>
+<%
+Connection con = null;
+PreparedStatement ps = null;
+ResultSet rs = null;
 
-<label>Father's Name</label>
+try{
 
-<input
-type="text"
-name="father"
-placeholder="Enter Father's Name"
-required>
+    con = DBConnection.getConnection();
 
-<br><br>
+    ps = con.prepareStatement(
+        "SELECT * FROM results WHERE enrollment=? ORDER BY semester"
+    );
 
-<button type="submit">
+    ps.setString(1,enrollment);
 
-VIEW RESULT
+    rs = ps.executeQuery();
 
-</button>
+    while(rs.next()){
 
-</form>
+        double percentage = rs.getDouble("percentage");
+        String status = percentage >= 40 ? "PASS" : "FAIL";
+%>
+
+<tr>
+
+<td><%=rs.getString("semester")%></td>
+<td><%=rs.getInt("subject1")%></td>
+<td><%=rs.getInt("subject2")%></td>
+<td><%=rs.getInt("subject3")%></td>
+<td><%=rs.getInt("subject4")%></td>
+<td><%=rs.getInt("subject5")%></td>
+<td><%=rs.getInt("total")%></td>
+<td><%=percentage%></td>
+
+<td class="<%=status.equals("PASS") ? "pass":"fail"%>">
+
+<%=status%>
+
+</td>
+
+</tr>
+
+<%
+    }
+
+}catch(Exception e){
+
+    out.println(e);
+
+}finally{
+
+    try{
+        if(rs!=null) rs.close();
+        if(ps!=null) ps.close();
+        if(con!=null) con.close();
+    }catch(Exception ex){}
+}
+%>
+
+</table>
+
+<a href="studentDashboard.jsp" class="btn">Back to Dashboard</a>
 
 </div>
 
 </body>
-
 </html>

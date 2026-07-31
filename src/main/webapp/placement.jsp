@@ -1,5 +1,5 @@
 <%@ page language="java" contentType="text/html; charset=UTF-8"
-    pageEncoding="UTF-8"%>
+pageEncoding="UTF-8"%>
 
 <!DOCTYPE html>
 <html>
@@ -8,7 +8,7 @@
 
 <meta charset="UTF-8">
 
-<title>Placement Details</title>
+<title>Placement | BBD University</title>
 
 <link rel="stylesheet" href="style.css">
 
@@ -16,141 +16,165 @@
 
 <body>
 
-<h2>Placement Cell - BBD University</h2>
+<header>
+
+<h1>BABU BANARASI DAS UNIVERSITY</h1>
+
+</header>
+
+<div class="navbar">
+
+<a href="index.jsp">HOME</a>
+
+<a href="about.jsp">ABOUT</a>
+
+<a href="admission.jsp">ADMISSION</a>
+
+<a href="placement.jsp">PLACEMENT</a>
+
+<a href="contact.jsp">CONTACT</a>
+
+<a href="login.jsp">LOGIN</a>
+
+</div>
+
+<div class="content">
+
+<h2>Training & Placement Cell</h2>
 
 <p>
-Babu Banarasi Das University (BBDU), Lucknow, has established itself as one
-of the leading institutions in Uttar Pradesh, not only for academics but
-also for its outstanding placement opportunities. The university has a
-dedicated Training and Placement Cell that works continuously to bridge the
-gap between students and the corporate world. The primary objective of the
-placement cell is to provide students with excellent career opportunities and
-prepare them for the challenges of the professional environment.
+
+The Training and Placement Cell of Babu Banarasi Das University is committed to providing excellent career opportunities to students. The department organizes campus recruitment drives, internship programs, industrial visits, technical workshops, aptitude training, mock interviews, and personality development sessions to prepare students for the corporate world.
+
 </p>
 
-<p>
-The Training and Placement Cell organizes various activities throughout the
-academic year, including aptitude training, mock interviews, group
-discussions, resume-building sessions, personality development programs, and
-technical workshops. These activities help students improve their confidence,
-communication skills, and technical abilities, making them industry-ready.
-</p>
+<h2>Top Recruiters</h2>
 
-<p>
-BBD University has collaborated with several reputed national and
-multinational companies across different sectors such as Information
-Technology, Banking, Consulting, Manufacturing, Healthcare, and E-Commerce.
-Every year, numerous companies visit the campus to recruit talented students
-from various departments.
-</p>
+<table border="1" width="100%" cellpadding="10" cellspacing="0">
 
-<p>
-The university takes pride in its strong placement record and the success of
-its alumni, who are working in leading organizations across India and abroad.
-Students are provided with internship opportunities that give them practical
-exposure and help them gain valuable industry experience before graduation.
-</p>
+<tr style="background:#800000;color:white;">
+<th>Company</th>
+<th>Industry</th>
+<th>Role</th>
+</tr>
 
-<p>
-Apart from placements, the university also promotes entrepreneurship and
-innovation among students. Dedicated incubation and innovation support
-encourage students to transform their ideas into successful ventures. The
-placement cell also conducts career counseling sessions to guide students in
-making informed career decisions.
-</p>
+<tr>
+<td>TCS</td>
+<td>IT Services</td>
+<td>Software Engineer</td>
+</tr>
 
-<h3>Placement Highlights</h3>
+<tr>
+<td>Infosys</td>
+<td>IT Services</td>
+<td>System Engineer</td>
+</tr>
+
+<tr>
+<td>Wipro</td>
+<td>IT Services</td>
+<td>Project Engineer</td>
+</tr>
+
+<tr>
+<td>Capgemini</td>
+<td>Consulting</td>
+<td>Software Developer</td>
+</tr>
+
+<tr>
+<td>Accenture</td>
+<td>Technology</td>
+<td>Associate Software Engineer</td>
+</tr>
+
+<tr>
+<td>HCL Technologies</td>
+<td>IT</td>
+<td>Graduate Engineer Trainee</td>
+</tr>
+
+</table>
+
+<br>
+
+<h2>Placement Highlights</h2>
 
 <ul>
 
-<li>
-<b>Dedicated Training and Placement Cell</b>
-</li>
+<li>Dedicated Placement Cell</li>
 
-<li>
-<b>100+ Companies Visit the Campus Every Year</b>
-</li>
+<li>100+ Recruiting Companies Every Year</li>
 
-<li>
-<b>Highest Package Offered:</b> Up to 24 LPA
-</li>
+<li>Internship Opportunities</li>
 
-<li>
-<b>Average Package:</b> 5-6 LPA
-</li>
+<li>Resume Building Sessions</li>
 
-<li>
-<b>Internship Opportunities Available</b>
-</li>
+<li>Mock Interviews & GD Practice</li>
 
-<li>
-<b>Mock Interviews and Group Discussions Conducted Regularly</b>
-</li>
+<li>Soft Skills & Aptitude Training</li>
 
-<li>
-<b>Personality Development and Soft Skills Training</b>
-</li>
-
-<li>
-<b>Industry-Oriented Workshops and Seminars</b>
-</li>
-
-<li>
-<b>Career Counseling and Guidance Support</b>
-</li>
-
-<li>
-<b>Strong Alumni Network Across Various Industries</b>
-</li>
+<li>Industry Expert Sessions</li>
 
 </ul>
 
-<h3>Top Recruiters</h3>
+<h2>Placement Process</h2>
 
-<ul>
+<ol>
 
-<li>TCS</li>
+<li>Student Registration</li>
 
-<li>Infosys</li>
+<li>Resume Verification</li>
 
-<li>Wipro</li>
+<li>Aptitude Test</li>
 
-<li>Capgemini</li>
+<li>Technical Interview</li>
 
-<li>HCL Technologies</li>
+<li>HR Interview</li>
 
-<li>Tech Mahindra</li>
+<li>Final Selection</li>
 
-<li>Accenture</li>
+<li>Offer Letter</li>
 
-<li>Cognizant</li>
+</ol>
 
-<li>Amazon</li>
-
-<li>Deloitte</li>
-
-<li>Byju's</li>
-
-<li>ICICI Bank</li>
-
-</ul>
+<h2>Career Development</h2>
 
 <p>
-BBD University believes that placements are an important aspect of higher
-education and remains committed to providing students with the best career
-opportunities. Through continuous training, industry interaction, and
-professional development programs, the university ensures that students are
-well prepared to excel in their careers.
+
+Students are encouraged to participate in coding competitions, hackathons, technical seminars, industrial training, certification programs, and personality development workshops to enhance their employability and professional skills.
+
 </p>
 
+<center>
+
+<a href="contact.jsp" class="apply-btn">
+
+Contact Placement Cell
+
+</a>
+
+</center>
+
+</div>
+
+<footer>
+
+<h3>Babu Banarasi Das University</h3>
+
 <p>
-With its commitment to academic excellence and career development, Babu
-Banarasi Das University continues to maintain its reputation as one of the
-preferred destinations for students seeking quality education and promising
-career opportunities. The university's placement cell plays a significant
-role in shaping the future of students and helping them achieve their
-professional aspirations.
+Sector I, Dr. Akhilesh Das Nagar,
+Faizabad Road,
+Lucknow - 226028
 </p>
+
+<p>Email : info@bbdu.ac.in</p>
+
+<p>Phone : +91-522-3911100</p>
+
+<p>© 2026 BBD University. All Rights Reserved.</p>
+
+</footer>
 
 </body>
 

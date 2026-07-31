@@ -1,5 +1,5 @@
 <%@ page language="java" contentType="text/html; charset=UTF-8"
-    pageEncoding="UTF-8"%>
+pageEncoding="UTF-8"%>
 
 <!DOCTYPE html>
 <html>
@@ -8,74 +8,211 @@
 
 <meta charset="UTF-8">
 
-<title>Contact us</title>
+<title>Contact Us | BBD University</title>
 
 <link rel="stylesheet" href="style.css">
 
 </head>
 
-
 <body>
+
+<header>
+
+<h1>BABU BANARASI DAS UNIVERSITY</h1>
+
+</header>
+
+<div class="navbar">
+
+<a href="index.jsp">HOME</a>
+
+<a href="about.jsp">ABOUT</a>
+
+<a href="admission.jsp">ADMISSION</a>
+
+<a href="placement.jsp">PLACEMENT</a>
+
+<a href="contact.jsp">CONTACT</a>
+
+<a href="login.jsp">LOGIN</a>
+
+</div>
+
+<div class="content">
 
 <h2>Contact Us</h2>
 
 <p>
-Babu Banarasi Das University (BBDU), Lucknow, is committed to maintaining
-effective communication with students, parents, faculty members, and visitors.
-The university believes that timely support and transparent communication play
-a vital role in ensuring a positive educational experience.
+
+If you have any questions regarding admissions, academics, placements, or student services, please contact us using the details below.
+
 </p>
 
-<p>
-The university campus is located on Faizabad Road, Lucknow, Uttar Pradesh,
-and is well connected by road and public transportation. BBD University
-provides dedicated support services through its administrative offices,
-admission cell, and student help desks.
-</p>
+<table border="1" width="100%" cellpadding="10" cellspacing="0">
 
-<p>
-Prospective students seeking admission can contact the admission department
-for detailed information regarding eligibility criteria, fee structure,
-available courses, scholarships, and the admission process.
-</p>
+<tr>
 
-<h3>Official Contact Details</h3>
+<th width="30%">Office</th>
 
-<ul>
+<td>Admission Office</td>
 
-<li>
-<b>Address:</b> Babu Banarasi Das University, Faizabad Road,
-Lucknow, Uttar Pradesh - 226028, India.
-</li>
+</tr>
 
-<li>
-<b>Phone:</b> +91-522-6196222
-</li>
+<tr>
 
-<li>
-<b>Email:</b> info@bbdu.ac.in
-</li>
+<th>Address</th>
 
-<li>
-<b>Website:</b> www.bbdu.ac.in
-</li>
+<td>
+Babu Banarasi Das University<br>
+Sector I, Dr. Akhilesh Das Nagar,<br>
+Faizabad Road,<br>
+Lucknow - 226028, Uttar Pradesh
+</td>
 
-<li>
-<b>Admission Helpline:</b> +91-522-3911100
-</li>
+</tr>
 
-</ul>
+<tr>
 
-<p>
-The university welcomes inquiries from students, parents, and visitors and
-remains committed to building a strong relationship with all its stakeholders
-through quality support and communication.
-</p>
+<th>Phone</th>
 
-</body>
-<a href="contact.jsp">
+<td>+91-522-3911100</td>
 
-Need Help?
+</tr>
+
+<tr>
+
+<th>Admission Helpline</th>
+
+<td>+91-8960000999</td>
+
+</tr>
+
+<tr>
+
+<th>Email</th>
+
+<td>info@bbdu.ac.in</td>
+
+</tr>
+
+<tr>
+
+<th>Website</th>
+
+<td>www.bbdu.ac.in</td>
+
+</tr>
+
+</table>
+
+<br>
+
+<h2>Send Your Query</h2>
+
+<form action="#" method="post">
+
+<label>Full Name</label><br>
+
+<input type="text"
+name="name"
+placeholder="Enter your name"
+required>
+
+<br><br>
+
+<label>Email</label><br>
+
+<input type="email"
+name="email"
+placeholder="Enter your email"
+required>
+
+<br><br>
+
+<label>Mobile Number</label><br>
+
+<input type="text"
+name="mobile"
+placeholder="Enter mobile number"
+required>
+
+<br><br>
+
+<label>Subject</label><br>
+
+<input type="text"
+name="subject"
+placeholder="Enter subject"
+required>
+
+<br><br>
+
+<label>Message</label><br>
+
+<textarea
+name="message"
+rows="6"
+style="width:100%;padding:10px;"
+placeholder="Write your message here..."
+required></textarea>
+
+<br><br>
+
+<input
+type="submit"
+value="Send Message"
+class="apply-btn">
+
+</form>
+
+<br>
+
+<h2>Follow Us</h2>
+
+<div class="social-bar">
+
+<a href="https://www.facebook.com/bbduniversity" target="_blank">
+
+F
 
 </a>
+
+<a href="https://www.instagram.com/bbduniversity/" target="_blank">
+
+In
+
+</a>
+
+<a href="https://www.linkedin.com/school/bbduniversityofficial/" target="_blank">
+
+Li
+
+</a>
+
+</div>
+
+</div>
+
+<footer>
+
+<h3>Babu Banarasi Das University</h3>
+
+<p>
+
+Sector I, Dr. Akhilesh Das Nagar,
+Faizabad Road,
+Lucknow - 226028
+
+</p>
+
+<p>Email : info@bbdu.ac.in</p>
+
+<p>Phone : +91-522-3911100</p>
+
+<p>© 2026 BBD University. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+
 </html>

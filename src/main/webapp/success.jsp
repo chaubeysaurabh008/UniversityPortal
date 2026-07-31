@@ -1,100 +1,53 @@
-<%@ page language="java" contentType="text/html; charset=UTF-8"
-    pageEncoding="UTF-8"%>
+<%@ page contentType="text/html;charset=UTF-8" %>
+
+<!DOCTYPE html>
 <html>
+<head>
+<title>Admission Success</title>
+
 <style>
 
 body{
-
-    margin:0;
-    background:#f2f2f2;
-    font-family:Arial;
-
+font-family:Arial;
+background:#f4f4f4;
 }
 
-.container{
-
-    width:400px;
-
-    margin:100px auto;
-
-    background:white;
-
-    padding:30px;
-
-    border-radius:10px;
-
-    box-shadow:0px 0px 10px gray;
-
+.box{
+width:500px;
+margin:120px auto;
+background:white;
+padding:30px;
+text-align:center;
+border-radius:10px;
+box-shadow:0 0 10px gray;
 }
 
-h1{
-
-    text-align:center;
-
-    color:red;
-
+h2{
+color:green;
 }
 
-label{
-
-    font-size:18px;
-
-}
-
-input{
-
-    width:100%;
-
-    padding:10px;
-
-    margin-top:5px;
-
-    border:1px solid gray;
-
-    border-radius:5px;
-
-}
-
-button{
-
-    width:100%;
-
-    padding:10px;
-
-    background:red;
-
-    color:white;
-
-    border:none;
-
-    border-radius:5px;
-
-    cursor:pointer;
-
-    font-size:18px;
-
-}
-
-button:hover{
-
-    background:darkred;
-
+a{
+text-decoration:none;
+font-size:18px;
 }
 
 </style>
 
+</head>
+
 <body>
 
-<h1>
-Application Submitted Successfully!
-</h1>
+<div class="box">
 
-<a href="index.jsp">
+<h2>🎉 Admission Submitted Successfully</h2>
 
-Go Home
+<p>Your application has been submitted successfully.</p>
 
-</a>
+<br>
+
+<a href="index.jsp">Go To Home</a>
+
+</div>
 
 </body>
-
 </html>
